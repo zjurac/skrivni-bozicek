@@ -915,7 +915,7 @@ const GIFTS = [
   {partner:true,t:"Cvetovi na ušesih",c:"LoNu Design",p:14.40,was:16,since:"26. 11. 2026",
    code:"DARILO",text:"Ročno izdelani uhani iz polimerne mase, lažji kot bančna kartica – na ušesu jih sploh ne čutiš, pa jih vseeno vsi opazijo. Kovinski deli so iz nerjavečega jekla, zato ne dražijo. Za vsak dan, za praznike in za darilo – za poroke, rojstne dneve in decembrska druženja.",
    img:"lonu-uhani.jpg?v=2",url:"https://www.lonu-design.si/izdelek/cvetovi-na-usesih"},
-  {partner:true,t:"Pesem po meri, paket Express",c:"PesemZaTebe",p:31.49,was:34.99,since:"15. 11. 2026",day:3,
+  {partner:true,t:"Pesem po meri, paket Express",c:"PesemZaTebe",p:31.49,was:34.99,since:"15. 11. 2026",day:22,
    hot:"vroča ponudba",
    code:"BOZICEK10",text:"Personalizirana pesem po tvoji zgodbi, posneta in poslana v MP3, besedilo pa v PDF. Express je najhitrej\u0161i paket. S kodo BOZICEK10 je 31,49 \u20ac namesto 34,99 \u20ac.",
    img:"pesemzatebe-2.jpg?v=2",url:"https://pesemzatebe.si"},
@@ -1014,7 +1014,7 @@ document.addEventListener("click",e=>{
 
 /* Adventni koledar */
 const ORDER=[7,19,2,14,23,10,5,21,12,1,17,8,24,3,15,20,6,11,22,4,16,9,13,18];
-const WIDE=new Set([19,12,6]), FREE=new Set([15,18,21]);
+const WIDE=new Set([19,12,6]), FREE=new Set([]);
 const CODES={};
 /* Pravi partnerji po dnevih. */
 /* Okenca brez partnerja: nasvet dneva. */
@@ -1034,6 +1034,33 @@ const TIPS={
   8:{t:"Dva, ki se ne smeta iz\u017erebati",
      text:"Pari, bratje in sestre ali sostanovalci si darila pogosto kupujejo \u017ee tako. Pri \u017erebanju lahko nastavi\u0161 izjeme in dolo\u010dena dva se ne moreta iz\u017erebati med sabo. Vse ostalo zme\u0161a ra\u010dunalnik, tako da nih\u010de ne ve, kdo komu kupuje \u2014 tudi ti ne.",
      btn:"Za\u010dni \u017erebanje",go:"zrebanje"},
+  10:{t:"Koliko ljudi je dovolj",
+     text:"Trije so minimum, da \u017ereb sploh deluje. Najbolje je med petimi in petnajstimi \u2013 dovolj, da je presene\u010denje pravo, in dovolj malo, da se vsi poznajo. Nad petnajst oseb potrebuje\u0161 Premium, ki dvigne mejo na petdeset.",
+     btn:"Za\u010dni \u017erebanje",go:"zrebanje"},
+  11:{t:"Darilo pod 15 evrov, ki ne izgleda poceni",
+     text:"Ena dobra stvar vedno prekosi tri majhne. Petnajst evrov je dovolj za kakovostno kavo, ro\u010dno izdelan kos ali igro, ki jo odprete isti ve\u010der \u2013 ni pa dovolj za tri drobnarije, ki kon\u010dajo v predalu.",
+     btn:"Ideje za darila",go:"darila"},
+  13:{t:"Kuhano vino v dvajsetih minutah",
+     text:"Liter rde\u010dega vina, dve \u017elici sladkorja, rezina pomaran\u010de, dve cimetovi palici, trije klin\u010dki in zvezdica janeza. Segrevaj na majhnem ognju petnajst minut, a nikoli do vreli\u0161\u010da \u2013 takrat alkohol izhlapi in ostane kislina. Za otroke isto, samo z jabol\u010dnim sokom namesto vina.",
+     btn:"Za\u010dni \u017erebanje",go:"zrebanje"},
+  15:{t:"Zadnji dan za zanesljivo po\u0161to",
+     text:"\u010ce naro\u010di\u0161 danes, bo darilo skoraj zagotovo pri\u0161lo pravo\u010dasno. Po 18. decembru postane dostava loterija, zato od takrat naprej raje izberi nekaj, kar lahko prevzame\u0161 sam ali pride po elektronski po\u0161ti.",
+     btn:"Ideje za darila",go:"darila"},
+  17:{t:"Igra za prazni\u010dno mizo",
+     text:"Preden odprete darila, naj vsak pove tri stvari o osebi, ki jo je iz\u017erebal, ne da bi izdal ime. Ostali ugibajo, komu je kupil. Traja pet minut in je bolj\u0161e od ti\u0161ine, ko vsi gledajo v telefone.",
+     btn:"Za\u010dni \u017erebanje",go:"zrebanje"},
+  18:{t:"Kako zaviti darilo, da se ne izda\u0161",
+     text:"Ne pi\u0161i z roko, ker ljudje pisavo prepoznajo. Ne uporabi papirja, ki ga ima\u0161 doma na roli \u2013 pogosto ga ima tudi oseba, ki jo obdaruje\u0161. In preveri, da v vre\u010dki ni ostal ra\u010dun, saj na njem pi\u0161e, kje si kupoval.",
+     btn:"Ideje za darila",go:"darila"},
+  20:{t:"Ne ve\u0161, kaj kupiti iz\u017erebani osebi?",
+     text:"Namesto ugibanja jo vpra\u0161aj. V paketu Premium lahko vsak postavi anonimno vpra\u0161anje osebi, ki jo je iz\u017erebal, ta pa odgovori, ne da bi vedela, kdo spra\u0161uje. Dve vpra\u0161anji sta po navadi dovolj.",
+     btn:"Poglej pakete",go:"paketi"},
+  21:{t:"Kako razkriti, kdo je bil \u010digav Bo\u017ei\u010dek",
+     text:"Ko so vsa darila odprta, naj vsak po vrsti ugane, kdo mu je kupil. Kdor ugane prvi, dobi zadnji pi\u0161kot. Razkritje je pogosto bolj\u0161i del ve\u010dera kot darila sama.",
+     btn:"Za\u010dni \u017erebanje",go:"zrebanje"},
+  23:{t:"Prepozno za po\u0161to",
+     text:"Trije, ki pridejo takoj: nekaj digitalnega, kar prejme\u0161 isti dan, vstopnica ali do\u017eivetje, ki ga natisne\u0161, in nekaj doma\u010dega \u2013 pecivo, kuhano vino, fotografija v okvirju. Nobeno od teh ne potrebuje dostavljalca.",
+     btn:"Ideje za darila",go:"darila"},
   24:{mark:"zadnje okence",t:"Vesel bo\u017ei\u010d",
      text:"\u010ce je letos pod drevesom pristalo darilo, ki je nekoga nasmejalo, je koledar opravil svoje. Hvala, ker si ga odpiral vse od prvega decembra.",
      btn:"Ideje za darila",go:"darila"}
@@ -1048,6 +1075,12 @@ const PARTNERS={
   16:{partner:true,t:"Kviz Slovenija: Pivo",c:"Slovenika",since:"27. 11. 2026",
       text:"Šestdeset vprašanj o pivovarnah, slogih piva in zgodovini pijače, vsako s tremi možnimi odgovori in razlago pravilnega. Kviz lahko izbereš v slovenščini ali angleščini.",
       p:9.99,was:14.9,url:"https://slovenika.eu/products/kviz-slovenija-pivo",img:"slovenika-kviz-pivo.jpg?v=2"},
+  19:{partner:true,t:"Alkotester za silvestrovanje",c:"Promilko",since:"11. 12. 2026",
+      text:"Decembrska darila so mimo, novo leto pa ne. Avtomat, na katerega gost pihne in v nekaj sekundah vidi svoje promile \u2013 za silvestrovanja, novoletne zabave podjetij in veselice. S kodo BOZICEK10 dobite 10 % popusta na osnovni paket.",
+      code:"BOZICEK10",url:"https://promilko.si",img:"promilko.jpg"},
+  22:{partner:true,t:"Pesem po meri, paket Express",c:"PesemZaTebe",since:"11. 12. 2026",
+      text:"Zadnji dan, ko se da \u0161e kaj naro\u010diti in dobiti pravo\u010dasno \u2013 pesem pride po elektronski po\u0161ti, zato dostave ne potrebuje. Personalizirana pesem po tvoji zgodbi, posneta v MP3, besedilo v PDF. S kodo BOZICEK10 je 31,49 \u20ac namesto 34,99 \u20ac.",
+      p:31.49,was:34.99,code:"BOZICEK10",url:"https://pesemzatebe.si",img:"pesemzatebe-2.jpg?v=2"},
   1:{partner:true,t:"Alkotester na va\u0161i zabavi",c:"Promilko",since:"15. 11. 2026",
       text:"Avtomat, na katerega gost pihne in v nekaj sekundah vidi svoje promile. Za poroke, veselice, silvestrovanja in novoletne zabave podjetij. S kodo dobite 10 % popusta na osnovni paket \u2014 kodo povejte ob povpra\u0161evanju.",
       code:"BOZICEK10",url:"https://promilko.si",img:"promilko.jpg"},
